@@ -1,0 +1,302 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1220;
+    color: #ffffff;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #101b30;
+    border-bottom: 1px solid #243653;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #4c9aff;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #4c9aff;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(135deg, #101b30, #142b4d);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tag {
+    color: #4c9aff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #4c9aff;
+}
+
+.description {
+    color: #b7c5d9;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #2878e8;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.main-button:hover {
+    background: #155ac0;
+}
+
+/* CIPHER SECTION */
+
+.cipher-section {
+    padding: 75px 10%;
+    background: #0b1220;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2,
+.about-section h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-heading p:last-child {
+    color: #aab8ca;
+}
+
+.cipher-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background: #142239;
+    border: 1px solid #294366;
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    color: #dce8fa;
+    font-weight: 600;
+}
+
+textarea,
+input {
+    width: 100%;
+    padding: 14px;
+    background: #0b1528;
+    border: 1px solid #354c6c;
+    border-radius: 7px;
+    color: white;
+    outline: none;
+    font-size: 15px;
+    margin-bottom: 22px;
+}
+
+textarea:focus,
+input:focus {
+    border-color: #4c9aff;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.keys {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin: 5px 0 30px;
+}
+
+button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.encrypt-btn {
+    background: #2878e8;
+    color: white;
+}
+
+.decrypt-btn {
+    background: #1caa83;
+    color: white;
+}
+
+.encrypt-btn:hover {
+    background: #155ac0;
+}
+
+.decrypt-btn:hover {
+    background: #138665;
+}
+
+.copy-btn {
+    background: #263d5c;
+    color: white;
+    margin-top: -10px;
+}
+
+.copy-btn:hover {
+    background: #38577e;
+}
+
+.status {
+    margin-top: 18px;
+    color: #72b5ff;
+    font-size: 14px;
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+    padding: 75px 10%;
+    text-align: center;
+    background: #101b30;
+}
+
+.about-section > p:not(.tag) {
+    max-width: 750px;
+    margin: 20px auto 40px;
+    color: #b7c5d9;
+    line-height: 1.8;
+}
+
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: left;
+}
+
+.info-card {
+    padding: 25px;
+    background: #172944;
+    border: 1px solid #294366;
+    border-radius: 10px;
+}
+
+.info-card h3 {
+    color: #4c9aff;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.info-card h4 {
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    color: #b7c5d9;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #080e19;
+    color: #9aabc1;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .keys,
+    .info-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .cipher-card {
+        padding: 22px;
+    }
+}

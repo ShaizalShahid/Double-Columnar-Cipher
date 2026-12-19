@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Double Columnar Cipher | Cybersecurity Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">DC<span>C</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#cipher">Encryption</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tag">CYBERSECURITY PROJECT</p>
+
+            <h1>Double Columnar<br>
+                <span>Transposition Cipher</span>
+            </h1>
+
+            <p class="description">
+                Secure your message through two rounds of
+                classical columnar transposition.
+                Explore encryption and decryption step by step.
+            </p>
+
+            <a href="#cipher" class="main-button">
+                Start Encrypting
+            </a>
+        </div>
+    </section>
+
+    <section class="cipher-section" id="cipher">
+
+        <div class="section-heading">
+            <p class="tag">MESSAGE SECURITY</p>
+            <h2>Encryption & Decryption</h2>
+            <p>Enter your message and two keys to begin.</p>
+        </div>
+
+        <div class="cipher-card">
+
+            <label for="message">Your Message</label>
+
+            <textarea
+                id="message"
+                placeholder="Enter your message here..."
+                rows="5"
+            ></textarea>
+
+            <div class="keys">
+
+                <div>
+                    <label for="key1">First Key</label>
+                    <input
+                        type="text"
+                        id="key1"
+                        placeholder="Enter first key"
+                    >
+                </div>
+
+                <div>
+                    <label for="key2">Second Key</label>
+                    <input
+                        type="text"
+                        id="key2"
+                        placeholder="Enter second key"
+                    >
+                </div>
+
+            </div>
+
+            <div class="buttons">
+                <button id="encryptBtn" class="encrypt-btn">
+                    Encrypt Message
+                </button>
+
+                <button id="decryptBtn" class="decrypt-btn">
+                    Decrypt Message
+                </button>
+            </div>
+
+            <div class="result-box">
+                <label for="result">Result</label>
+
+                <textarea
+                    id="result"
+                    rows="4"
+                    placeholder="Your result will appear here..."
+                    readonly
+                ></textarea>
+
+                <button id="copyBtn" class="copy-btn">
+                    Copy Result
+                </button>
+            </div>
+
+            <p id="status" class="status"></p>
+
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+
+        <p class="tag">LEARN THE TECHNOLOGY</p>
+
+        <h2>About the Cipher</h2>
+
+        <p>
+            The Double Columnar Transposition Cipher is a
+            classical encryption technique that rearranges
+            letters using two different keys.
+
+            It applies columnar transposition twice to create
+            an encrypted message.
+        </p>
+
+        <div class="info-cards">
+
+            <div class="info-card">
+                <h3>01</h3>
+                <h4>First Transposition</h4>
+                <p>
+                    The message is rearranged using the first key.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>02</h3>
+                <h4>Second Transposition</h4>
+                <p>
+                    The resulting text is rearranged using the second key.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>03</h3>
+                <h4>Decryption</h4>
+                <p>
+                    Both transpositions are reversed to recover
+                    the original message.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>Double Columnar Transposition Cipher</p>
+        <p>Information Security Academic Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
